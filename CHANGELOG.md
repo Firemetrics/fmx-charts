@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.3.0] - 2026-11-28
+
+### 🚀 Features
+
+- Update fmx to v0.16.0
 ## [2.2.2] - 2026-11-11
 
 ### 🐛 Bug Fixes
