@@ -214,6 +214,12 @@ components:
     livenessProbe: {}
     # -- Readiness probe configuration for the Fuego pods.
     readinessProbe: {}
+    oidc:
+      # -- How Fuego checks access tokens: "introspection" or "jwt". Empty uses Fuego's default (introspection).
+      tokenValidationMode: ""
+      # -- Accepted values of the access token's `aud` claim, comma-separated. Empty: the audience is not checked.
+      # With the bundled Keycloak, tokens carry the Fuego FHIR base URL (`https://<hostname>/fhir/`) as audience.
+      audience: ""
     oidcClientSecret:
       # -- The secret containing the OIDC client credentials for Fuego.
       name: fuego-oidc-client

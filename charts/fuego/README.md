@@ -50,11 +50,13 @@
 | initContainers | list | `[]` |  |
 | livenessProbe | object | `{}` |  |
 | logging.format | string | `"json"` | The log format for Fuego ("plain" or "json"). |
+| oidc.audience | string | `""` | Accepted values of the token's `aud` claim, comma-separated. Empty: the audience is not checked. |
 | oidc.clientSecret.idKey | string | `"id"` |  |
 | oidc.clientSecret.name | string | `"fuego-oidc-client"` |  |
 | oidc.clientSecret.secretKey | string | `"secret"` |  |
 | oidc.discoveryUrl | string | `""` |  |
 | oidc.enabled | bool | `false` |  |
+| oidc.tokenValidationMode | string | `""` | How Fuego checks access tokens: "introspection" or "jwt". Empty uses Fuego's default (introspection). |
 | publicUrl | string | `"http://example.com/fhir"` |  |
 | readinessProbe | object | `{}` |  |
 | securityContext.allowPrivilegeEscalation | bool | `false` |  |

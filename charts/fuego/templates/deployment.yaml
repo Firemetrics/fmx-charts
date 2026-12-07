@@ -216,6 +216,14 @@ spec:
               value: "true"
             - name: FUEGO__OIDC__DISCOVERY_URL
               value: {{ .Values.oidc.discoveryUrl | quote }}
+            {{- with .Values.oidc.tokenValidationMode }}
+            - name: FUEGO__OIDC__TOKEN_VALIDATION_MODE
+              value: {{ . | quote }}
+            {{- end }}
+            {{- with .Values.oidc.audience }}
+            - name: FUEGO__OIDC__AUDIENCE
+              value: {{ . | quote }}
+            {{- end }}
             - name: FUEGO__OIDC__CLIENT_ID
               valueFrom:
                 secretKeyRef:

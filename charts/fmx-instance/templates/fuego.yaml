@@ -75,6 +75,8 @@ spec:
         oidc:
           enabled: {{ .Values.oidc.enabled }}
           discoveryUrl: {{ include "oidcDiscoveryUrl" . | quote }}
+          tokenValidationMode: {{ .Values.components.fuego.oidc.tokenValidationMode | quote }}
+          audience: {{ .Values.components.fuego.oidc.audience | quote }}
           clientSecret: {{ .Values.components.fuego.oidcClientSecret | toYaml | nindent 12 }}
 
         caCertsConfigMap:

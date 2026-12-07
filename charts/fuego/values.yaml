@@ -61,6 +61,10 @@ service:
 oidc:
   enabled: false
   discoveryUrl: ""
+  # -- How Fuego checks access tokens: "introspection" or "jwt". Empty uses Fuego's default (introspection).
+  tokenValidationMode: ""
+  # -- Accepted values of the token's `aud` claim, comma-separated. Empty: the audience is not checked.
+  audience: ""
   clientSecret:
     name: "fuego-oidc-client"
     idKey: "id"

@@ -87,6 +87,8 @@
 | components.fuego.image | string | `""` | Override the full Fuego image (bypasses firemetricsVersion). |
 | components.fuego.livenessProbe | object | `{}` | Liveness probe configuration for the Fuego pods. |
 | components.fuego.logging.format | string | `"json"` | The log format for Fuego ("plain" or "json"). |
+| components.fuego.oidc.audience | string | `""` | Accepted values of the access token's `aud` claim, comma-separated. Empty: the audience is not checked. With the bundled Keycloak, tokens carry the Fuego FHIR base URL (`https://<hostname>/fhir/`) as audience. |
+| components.fuego.oidc.tokenValidationMode | string | `""` | How Fuego checks access tokens: "introspection" or "jwt". Empty uses Fuego's default (introspection). |
 | components.fuego.oidcClientSecret.idKey | string | `"id"` | The key in the secret containing the OIDC client ID. |
 | components.fuego.oidcClientSecret.name | string | `"fuego-oidc-client"` | The secret containing the OIDC client credentials for Fuego. |
 | components.fuego.oidcClientSecret.secretKey | string | `"secret"` | The key in the secret containing the OIDC client secret. |
