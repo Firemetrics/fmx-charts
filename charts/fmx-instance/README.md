@@ -100,7 +100,7 @@
 | components.grafana.databaseUserSecret.usernameKey | string | `"username"` | The key in the secret containing the Grafana database username. |
 | components.grafana.enabled | bool | `true` | Enable the Grafana component. |
 | components.grafana.env | list | `[]` | Extra environment variables for Grafana pods. |
-| components.grafana.image | string | `"ghcr.io/firemetrics/firemetrics-dashboards:01e5524"` | The image used for Grafana pods. |
+| components.grafana.image | string | `"ghcr.io/firemetrics/firemetrics-dashboards:v1.0.0"` | The image used for Grafana pods. |
 | components.grafana.livenessProbe | object | `{"failureThreshold":30,"httpGet":{"path":"/api/health","port":3000},"periodSeconds":10,"timeoutSeconds":30}` | Liveness probe configuration for Grafana pods. |
 | components.grafana.oidcClientSecret.idKey | string | `"id"` | The key in the secret containing the OIDC client ID. |
 | components.grafana.oidcClientSecret.name | string | `"grafana-oidc-client"` | The secret containing the OIDC client credentials for Grafana. |

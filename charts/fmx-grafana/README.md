@@ -28,7 +28,7 @@
 | database.userSecret.passwordKey | string | `"password"` |  |
 | database.userSecret.usernameKey | string | `"username"` |  |
 | env | list | `[]` |  |
-| image | string | `"ghcr.io/firemetrics/firemetrics-dashboards:01e5524"` |  |
+| image | string | `"ghcr.io/firemetrics/firemetrics-dashboards:v1.0.0"` |  |
 | imagePullSecret | string | `""` |  |
 | initContainers | list | `[]` |  |
 | livenessProbe.failureThreshold | int | `30` |  |
