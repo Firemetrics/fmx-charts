@@ -1,6 +1,6 @@
 serverRootUrl: http://example.com/grafana/
 publicPath: ""
-image: ghcr.io/firemetrics/firemetrics-dashboards:01e5524
+image: ghcr.io/firemetrics/firemetrics-dashboards:v1.0.0
 imagePullSecret: ""
 initContainers: []
 env: []
